@@ -17,6 +17,7 @@ The Game ID can be one of the following values:
  - **Dinosaur Discovery:** *0x06*
  - **Betsi the Tudor Dog:** *0x08*
  - **Guardians of the Greenwood:** *0x0D*
+ - **Patch the Puppy:** *0x11*
  - **Find It Fix It:** *0x12*
  - **Darryl the Dragon:** *0xFF*
 
