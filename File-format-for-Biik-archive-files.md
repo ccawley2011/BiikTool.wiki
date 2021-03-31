@@ -49,7 +49,7 @@ The file itself is prefixed by a second header, which contains more infomation a
 
 The file type can be one of the following values:
 - 1 is an image.
-- 2 is an ArcTracker module.
+- 2 is an [[ArcTracker module|Music-and-Sound-Effects#format]].
 - 9 is a script file.
 - 11 is a [Draw file](https://www.riscosopen.org/wiki/documentation/show/File%20formats:%20DrawFile).
 - 15 is a co-ordinates file.
