@@ -1,5 +1,3 @@
-# Music and Sound Effects
-
 ## Format
 
 All games support using the [Archimedes Tracker](https://github.com/libxmp/libxmp/blob/master/docs/formats/archimedes_tracker.txt) module format for music and sound effects.
