@@ -1,5 +1,3 @@
-# File format for Biik archive files
-
 All values are in little-endian for RISC OS and Windows data files, and in big-endian for Macintosh files. Strings are null terminated, then the file size is padded to a multiple of 4 bytes.
 
 | Offset | Size | Description                                                                                          |
